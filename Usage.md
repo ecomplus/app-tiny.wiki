@@ -25,7 +25,7 @@ Por padrão sincronizações automáticas estão desabilitadas. Após a instala�
 **GET** | Unwatched | Retorna lista de produtos que estão excluídos da sincronização. | `/ecom/unwatched` | `{}`
 **POST** | Unwatched | Envia uma lista de produtos que não serão sincronizados | `/ecom/unwatched` | `["5d1a34fe6a3fa57d5fd349ee", "5c700e82c626be23430d4fa7"]`
 **DELETE** | Unwatched | Remove produto da lista de excluidos e retoma a sincronização do mesmo. | `/ecom/unwatched` | `["5d1a34fe6a3fa57d5fd349ee", "5c700e82c626be23430d4fa7"]`
-**POST** | Orders | Envia da E-Com Plus para o Tiny pedidos referente aos ids informados. | `/ecom/products` | `["5d1a34fe6a3fa57d5fd349ee", "5c700e82c626be23430d4fa7"]`
+**POST** | Orders | Envia da E-Com Plus para o Tiny pedidos referente aos ids informados. | `/ecom/orders` | `["5d1a34fe6a3fa57d5fd349ee", "5c700e82c626be23430d4fa7"]`
 
 > Tiny para E-Com Plus
 
