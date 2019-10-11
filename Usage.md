@@ -24,14 +24,14 @@ Por padrão sincronizações automáticas estão desabilitadas. Após a instala�
 **DELETE** | Products | Deleta produto do banco de dados do aplicativo e inclui o produto na lista de excluídos. *OBS: parâmetro `_id` deve se referir ao ObjectId do produto da [E-Com Plus Store API](https://developers.e-com.plus/docs/api/#/store/products/).* | `/ecom/products/:_id` | `{}`
 **GET** | Unwatched | Retorna lista de produtos que estão excluídos da sincronização. | `/ecom/unwatched` | `{}`
 **POST** | Unwatched | Envia uma lista de produtos que não serão sincronizados | `/ecom/unwatched` | `["5d1a34fe6a3fa57d5fd349ee", "5c700e82c626be23430d4fa7"]`
-**DELETE** | Unwatched | Remove produto da lista de excluidos e retoma a sincronização do mesmo. | `/ecom/unwatched` | `["5d1a34fe6a3fa57d5fd349ee", "5c700e82c626be23430d4fa7"]`
+**DELETE** | Unwatched | Remove produto da lista de excluidos e retoma a sincronização do mesmo. | `/ecom/unwatched/:_id` | `{}`
 **POST** | Orders | Envia da E-Com Plus para o Tiny pedidos referente aos ids informados. | `/ecom/orders` | `["5d1a34fe6a3fa57d5fd349ee", "5c700e82c626be23430d4fa7"]`
 
 > Tiny para E-Com Plus
 
  Método |Resource | Descrição | API Url | Body
 --------|---------|-----------|---------|-----
-**POST**| Products| Envia produto do Tiny para E-Com Plus| `/tiny/products` | `['511134']`
+**POST**| Products| Envia produto do Tiny para E-Com Plus| `/tiny/products` | `["meu-sku-1', "meu-sku-2", "meu-sku-3"]`
 
 Obs:
   - As requisições na API devem ser acompanhadas dos parâmetros X-Store-Id e X-Real-Ip no headers.
