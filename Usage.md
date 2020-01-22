@@ -37,5 +37,5 @@ Obs:
   - As requisições na API devem ser acompanhadas dos parâmetros X-Store-Id e X-Real-Ip no headers.
   - As sicronizações ocorrem em segundo plano.
 
-API Uri: `https://app-tiny.herokuapp.com/`
+API Uri: `https://tiny.ecomplus.biz/`
 
